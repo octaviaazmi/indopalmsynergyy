@@ -34,3 +34,8 @@ lb.querySelector('.lb-x').addEventListener('click',hide);
 lb.querySelector('.lb-p').addEventListener('click',()=>show(ix-1));
 lb.querySelector('.lb-n').addEventListener('click',()=>show(ix+1));
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')show(ix-1);if(e.key==='ArrowRight')show(ix+1);});
+
+// penghalang simpan media: blok klik kanan & drag pada foto/video (bukan proteksi mutlak)
+['contextmenu','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{
+  if(e.target.closest&&e.target.closest('img,video,.mz,.lg-b,.lb'))e.preventDefault();
+}));

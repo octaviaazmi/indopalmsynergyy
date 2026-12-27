@@ -179,3 +179,8 @@ nav{gap:24px}
 @media(max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}.vids{grid-template-columns:1fr}}
 @media(max-width:560px){.logos{grid-template-columns:repeat(2,1fr)}.lg-b{height:110px}}
 @media(max-width:1180px){nav{gap:18px}}
+
+/* ── penghalang simpan media (deterrent) ── */
+img,video{-webkit-user-select:none;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}
+.mz img,.lg-b img,.lb img{pointer-events:none}
+#mitra-bisnis .logos{margin-top:28px}
